@@ -1,0 +1,22 @@
+{
+ "source": "locations mapping/Location Data.xlsx, sheet Sheet1 (team building table)",
+ "buildings": {
+  "MRB 3": "23C",
+  "MRB IV": "269",
+  "PRB": "215",
+  "RRB": "200",
+  "Light Hall": "123",
+  "Learned Lab": "23A",
+  "MCN": "23",
+  "MCN II": "23D",
+  "SC Chemistry": "SC7",
+  "SC Molec Biology": "SC2",
+  "SC Physics & Astronomy": "SC6",
+  "SC Science & Engineering": "SC5",
+  "FEL": "186",
+  "Featheringill": "27",
+  "Studio Arts": "268",
+  "ESB": "299",
+  "Olin": "54"
+ }
+}

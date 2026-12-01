@@ -1,0 +1,653 @@
+[
+ {
+  "form": "901",
+  "code": "18",
+  "col": "Text",
+  "value": "Mock lab 901: nothing else answered",
+  "why": "title goes to code 18 as written"
+ },
+ {
+  "form": "901",
+  "code": "587",
+  "col": "single_location",
+  "value": null,
+  "why": "no room: Location Combined written once, bare"
+ },
+ {
+  "form": "902",
+  "code": "294",
+  "col": "yes_no",
+  "value": "N",
+  "why": "normalized 'No' wins over the original 'YES.'"
+ },
+ {
+  "form": "902",
+  "code": "287",
+  "col": "yes_no",
+  "value": "N",
+  "why": "'N/A' reads as No"
+ },
+ {
+  "form": "902",
+  "code": "163",
+  "col": "yes_no",
+  "value": null,
+  "why": "an answer that is neither yes nor no leaves Yes/No blank ..."
+ },
+ {
+  "form": "902",
+  "code": "163",
+  "col": "Text",
+  "value": "Not sure, ask the PI",
+  "why": "... and keeps the lab's words"
+ },
+ {
+  "form": "903",
+  "code": "575.1",
+  "col": "dropdown_description",
+  "value": "Escherichia coli",
+  "why": "agent name = the normalized Q2 name"
+ },
+ {
+  "form": "903",
+  "code": "81.1",
+  "col": "Text_Short",
+  "value": "BSL-1",
+  "why": "Q2 column 2"
+ },
+ {
+  "form": "903",
+  "code": "105.1",
+  "col": "Text_Short",
+  "value": "10 L",
+  "why": "Q4.a row joined by name"
+ },
+ {
+  "form": "903",
+  "code": "107.1",
+  "col": "yes_no",
+  "value": "N",
+  "why": "Q4.a yes/no joined by name"
+ },
+ {
+  "form": "903",
+  "code": "128.1",
+  "col": "Text_Short",
+  "value": "E. coli",
+  "why": "Q8 row joined by name (its own wording is kept)"
+ },
+ {
+  "form": "903",
+  "code": "129.1",
+  "col": "Text_Short",
+  "value": "M1500001",
+  "why": "Q8 column 2"
+ },
+ {
+  "form": "903",
+  "code": "127.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "an animal-protocol (Q8) row joined -> Y"
+ },
+ {
+  "form": "903",
+  "code": "575.2",
+  "col": "dropdown_description",
+  "value": "Salmonella enterica",
+  "why": "Q4.a row with no Q2 agent -> own entry"
+ },
+ {
+  "form": "903",
+  "code": "105.2",
+  "col": "Text_Short",
+  "value": "1 L",
+  "why": "... carrying its answers"
+ },
+ {
+  "form": "903",
+  "code": "127.2",
+  "col": "yes_no",
+  "value": "N",
+  "why": "... and no animal-protocol row"
+ },
+ {
+  "form": "904",
+  "code": "575.1",
+  "col": "dropdown_description",
+  "value": "E. coli K-12",
+  "why": "Q2 agent, nothing joined by name"
+ },
+ {
+  "form": "904",
+  "code": "105.1",
+  "col": "Text_Short",
+  "value": null,
+  "why": "'E coli cultures' != 'E. coli K-12': not joined"
+ },
+ {
+  "form": "904",
+  "code": "129.1",
+  "col": "Text_Short",
+  "value": "M1500009",
+  "why": "the single Q8 row applies to every agent"
+ },
+ {
+  "form": "904",
+  "code": "575.2",
+  "col": "dropdown_description",
+  "value": "E coli cultures",
+  "why": "unjoined Q4.a row -> own entry"
+ },
+ {
+  "form": "904",
+  "code": "575.3",
+  "col": "dropdown_description",
+  "value": "Salmonella cultures",
+  "why": "second unjoined Q4.a row -> own entry"
+ },
+ {
+  "form": "905",
+  "code": "223",
+  "col": "yes_no",
+  "value": "N",
+  "why": "shipping 'Not planned' -> N"
+ },
+ {
+  "form": "905",
+  "code": "587.1",
+  "col": "single_location",
+  "value": "269:9415",
+  "why": "first room of the split cell"
+ },
+ {
+  "form": "905",
+  "code": "587.2",
+  "col": "single_location",
+  "value": "269:9420",
+  "why": "second room of the split cell"
+ },
+ {
+  "form": "905",
+  "code": "587.3",
+  "col": "single_location",
+  "value": "Wilson Hall 014",
+  "why": "no building code: the lab's entry as written"
+ },
+ {
+  "form": "905",
+  "code": "587.4",
+  "col": "single_location",
+  "value": "269:9425",
+  "why": "a storage location that is not a lab room -> own entry"
+ },
+ {
+  "form": "905",
+  "code": "328.1",
+  "col": "custom_ddl",
+  "value": "Assigned to PI Only",
+  "why": "space assignment wording -> On Site option"
+ },
+ {
+  "form": "905",
+  "code": "328.2",
+  "col": "custom_ddl",
+  "value": "Assigned to PI Only",
+  "why": "both rooms of the cell share the answer"
+ },
+ {
+  "form": "905",
+  "code": "328.3",
+  "col": "custom_ddl",
+  "value": "Shared",
+  "why": ""
+ },
+ {
+  "form": "905",
+  "code": "831.1",
+  "col": "Text_Short",
+  "value": "Cell culture",
+  "why": "the lab's words for the space"
+ },
+ {
+  "form": "905",
+  "code": "822.1",
+  "col": "Text",
+  "value": "BSL-2 work",
+  "why": ""
+ },
+ {
+  "form": "905",
+  "code": "337.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "the freezer is in 9415"
+ },
+ {
+  "form": "905",
+  "code": "343.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "device type Freezers -> freezer gate"
+ },
+ {
+  "form": "905",
+  "code": "360.1",
+  "col": "yes_no",
+  "value": "N",
+  "why": "no refrigerator in 9415"
+ },
+ {
+  "form": "905",
+  "code": "345.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "locked"
+ },
+ {
+  "form": "905",
+  "code": "346.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "inventory"
+ },
+ {
+  "form": "905",
+  "code": "834.1",
+  "col": "Text",
+  "value": "-80 freezer | viral stocks",
+  "why": "device + what it holds"
+ },
+ {
+  "form": "905",
+  "code": "337.2",
+  "col": "yes_no",
+  "value": "N",
+  "why": "9420 holds no device"
+ },
+ {
+  "form": "905",
+  "code": "360.4",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "device type Refrigerators"
+ },
+ {
+  "form": "905",
+  "code": "345.4",
+  "col": "yes_no",
+  "value": "N",
+  "why": "not locked"
+ },
+ {
+  "form": "905",
+  "code": "367.1",
+  "col": "custom_ddl",
+  "value": "Long Term",
+  "why": "Q3 Yes -> Long Term, on every room"
+ },
+ {
+  "form": "905",
+  "code": "367.3",
+  "col": "custom_ddl",
+  "value": "Long Term",
+  "why": ""
+ },
+ {
+  "form": "905",
+  "code": "331.1",
+  "col": "Checklist",
+  "value": "Biological Safety Cabinet (Type II)",
+  "why": "2B Q5 plating = Yes -> BSC, every room"
+ },
+ {
+  "form": "905",
+  "code": "331.4",
+  "col": "Checklist",
+  "value": "Biological Safety Cabinet (Type II)",
+  "why": ""
+ },
+ {
+  "form": "906",
+  "code": "609.1",
+  "col": "Text_Short",
+  "value": "27G needle",
+  "why": "BMR 2D sharps first"
+ },
+ {
+  "form": "906",
+  "code": "Section Name (indicate the main section the sharps questions are in)@609.1",
+  "col": null,
+  "value": "2D: Human-Derived Materials",
+  "why": "BMR sharps carry their section"
+ },
+ {
+  "form": "906",
+  "code": "609.2",
+  "col": "Text_Short",
+  "value": "Scalpel",
+  "why": "SFC viral-vector sharps appended"
+ },
+ {
+  "form": "906",
+  "code": "612.2",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "self-shielding ticked -> safety-engineered Y"
+ },
+ {
+  "form": "906",
+  "code": "Section Name (indicate the main section the sharps questions are in)@609.2",
+  "col": null,
+  "value": "Animals: 13c.1 (Question Group)",
+  "why": "SFC sharps carry the 13c.1 section"
+ },
+ {
+  "form": "906",
+  "code": "67",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "a viral-vector form exists -> gate Y"
+ },
+ {
+  "form": "907",
+  "code": "67",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "viral-vector form present"
+ },
+ {
+  "form": "907",
+  "code": "790",
+  "col": "yes_no",
+  "value": "Y",
+  "why": ""
+ },
+ {
+  "form": "907",
+  "code": "787.1",
+  "col": null,
+  "value": "M1700001",
+  "why": "one IACUC entry per form, as written"
+ },
+ {
+  "form": "907",
+  "code": "799.1",
+  "col": null,
+  "value": "Biological Materials & Practices Record: Viral Vectors Administered to Animals",
+  "why": "described by the form title"
+ },
+ {
+  "form": "907",
+  "code": "415.1",
+  "col": null,
+  "value": "M1700001",
+  "why": "13c.1 entry 1"
+ },
+ {
+  "form": "907",
+  "code": "416.1",
+  "col": null,
+  "value": "AAV9-GFP",
+  "why": ""
+ },
+ {
+  "form": "907",
+  "code": "416.2",
+  "col": null,
+  "value": "LV-Cre",
+  "why": "13c.1 entry 2: one per vector"
+ },
+ {
+  "form": "907",
+  "code": "420.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": ""
+ },
+ {
+  "form": "907",
+  "code": "423.1",
+  "col": null,
+  "value": "Mouse",
+  "why": "species = the normalized SFC species (no BMR species)"
+ },
+ {
+  "form": "907",
+  "code": "747.1",
+  "col": null,
+  "value": "Mouse",
+  "why": "Vert T2 species"
+ },
+ {
+  "form": "907",
+  "code": "792.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "'Will you use a BSC?' No -> 'outside a BSC?' Y"
+ },
+ {
+  "form": "908",
+  "code": "595",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "section 4: a toxin SOP exists"
+ },
+ {
+  "form": "908",
+  "code": "505",
+  "col": "Checklist",
+  "value": "Biological Toxins",
+  "why": ""
+ },
+ {
+  "form": "908",
+  "code": "537",
+  "col": "Checklist",
+  "value": "Biological Toxins",
+  "why": ""
+ },
+ {
+  "form": "908",
+  "code": "679",
+  "col": null,
+  "value": "10% bleach",
+  "why": "SOP Q7 surface decontaminant"
+ },
+ {
+  "form": "908",
+  "code": "669",
+  "col": null,
+  "value": "Lab coat, gloves",
+  "why": "SOP Q8 PPE"
+ },
+ {
+  "form": "908",
+  "code": "892",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "13d gate"
+ },
+ {
+  "form": "908",
+  "code": "893.1",
+  "col": null,
+  "value": "Tetrodotoxin (TTX)",
+  "why": "normalized toxin name"
+ },
+ {
+  "form": "908",
+  "code": "903.1",
+  "col": "yes_no",
+  "value": "N",
+  "why": "a hood is named -> 'outside a hood?' N"
+ },
+ {
+  "form": "908",
+  "code": "921.1",
+  "col": null,
+  "value": "10% bleach",
+  "why": ""
+ },
+ {
+  "form": "908",
+  "code": "787.1",
+  "col": null,
+  "value": "M1800002",
+  "why": "IACUC entry for the toxin form"
+ },
+ {
+  "form": "908",
+  "code": "799.1",
+  "col": null,
+  "value": "Biological Toxin Laboratory Standard Operating Procedure",
+  "why": ""
+ },
+ {
+  "form": "908",
+  "code": "609.1",
+  "col": "Text_Short",
+  "value": "Syringe for dilution",
+  "why": "toxin sharps row"
+ },
+ {
+  "form": "908",
+  "code": "Section Name (indicate the main section the sharps questions are in)@609.1",
+  "col": null,
+  "value": "2C: Biological Toxins",
+  "why": "toxin sharps carry section 2C"
+ },
+ {
+  "form": "909",
+  "code": "571",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "a transgenic-rodent form exists"
+ },
+ {
+  "form": "909",
+  "code": "68",
+  "col": "yes_no",
+  "value": "Y",
+  "why": ""
+ },
+ {
+  "form": "909",
+  "code": "480.1",
+  "col": null,
+  "value": "C57BL/6-Tg(Ins1-cre)",
+  "why": "Vert T1 line"
+ },
+ {
+  "form": "909",
+  "code": "481.1",
+  "col": null,
+  "value": "Mouse",
+  "why": "normalized species"
+ },
+ {
+  "form": "909",
+  "code": "484.1",
+  "col": null,
+  "value": "VGER",
+  "why": "normalized facility"
+ },
+ {
+  "form": "909",
+  "code": "486.1",
+  "col": null,
+  "value": "M1900003",
+  "why": "the form's IACUC number on every entry"
+ },
+ {
+  "form": "909",
+  "code": "642.1",
+  "col": "yes_no",
+  "value": "N",
+  "why": "gene drive = BMR S1 Q4 (s1_q16)"
+ },
+ {
+  "form": "910",
+  "code": "404.1",
+  "col": null,
+  "value": "HEK293",
+  "why": "human-cell row first"
+ },
+ {
+  "form": "910",
+  "code": "406.1",
+  "col": null,
+  "value": "Intravenous injection",
+  "why": "normalized route"
+ },
+ {
+  "form": "910",
+  "code": "404.2",
+  "col": null,
+  "value": "CHO-K1",
+  "why": "RDNA-cell row stacked after it"
+ },
+ {
+  "form": "910",
+  "code": "406.2",
+  "col": null,
+  "value": "Intraperitoneal injection",
+  "why": ""
+ },
+ {
+  "form": "910",
+  "code": "66",
+  "col": "yes_no",
+  "value": "Y",
+  "why": "human or RDNA cell form present"
+ },
+ {
+  "form": "911",
+  "code": "18",
+  "col": "Text",
+  "value": "=SUM(A1:A2) is a title, not a formula",
+  "why": "a leading '=' stays text"
+ },
+ {
+  "form": "911",
+  "code": "34.1",
+  "col": "Text_Short",
+  "value": "<i>Escherichia coli</i> lacZ",
+  "why": "HTML tags kept, as in stage 1"
+ },
+ {
+  "form": "911",
+  "code": "35.1",
+  "col": "yes_no",
+  "value": "Y",
+  "why": ""
+ },
+ {
+  "form": "912",
+  "code": "790",
+  "col": "yes_no",
+  "value": "N",
+  "why": "no viral-vector form"
+ },
+ {
+  "form": "912",
+  "code": "892",
+  "col": "yes_no",
+  "value": "N",
+  "why": "no toxin form"
+ },
+ {
+  "form": "912",
+  "code": "572",
+  "col": "yes_no",
+  "value": "N",
+  "why": "no TG non-rodent form"
+ },
+ {
+  "form": "950",
+  "code": "@left-out",
+  "col": null,
+  "value": "950",
+  "why": "SFC form without its BMR: left out, listed"
+ }
+]

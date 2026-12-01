@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Excel's lock files while a workbook is open
+~$*.xlsx
+
+# Real registration data never goes into this repository: each batch stays on the computer that
+# processes it, and the maintainers' real-data sample is shared privately.
+raw input/*
+normalized input/*
+output/*
+!raw input/.gitkeep
+!normalized input/.gitkeep
+!output/.gitkeep
+tests/sample/
+tests/expected/
+tests/provenance/
+# written by the full test; quotes real answers when the real sample is present
+tests/TEST_RESULTS.md

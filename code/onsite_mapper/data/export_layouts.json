@@ -1,0 +1,2307 @@
+{
+"source": "frozen from src/ibc/naming.py (the extractor's registry) and the hover text src/ibc/export_workbook.py writes; 2026-12-01",
+"bmr_v2025": {
+"sheets": {
+"master": [
+"bmr_number",
+"s1_q1",
+"s1_q2",
+"s1_q3",
+"s1_q4",
+"s1_q5",
+"s1_q6",
+"s1_q7",
+"s1_q8",
+"s1_q9",
+"s1_q10",
+"s1_q11",
+"s1_q12",
+"s1_q13",
+"s1_q14",
+"s1_q15",
+"s1_q16",
+"s1_q17",
+"s1_q18",
+"s1_q19",
+"s1_q20",
+"s2a1_q1",
+"s2a1_q2",
+"s2a1_q3",
+"s2a1_q4",
+"s2a1_q5",
+"s2a1_q6",
+"s2a1_q7",
+"s2a1_q8",
+"s2a1_q9",
+"s2a1_q10",
+"s2a1_q11",
+"s2a1_q12",
+"s2a1_q13",
+"s2a1_q14",
+"s2a1_q15",
+"s2a1_q16",
+"s2a1_q17",
+"s2b_q1",
+"s2b_q2",
+"s2b_q3",
+"s2b_q4",
+"s2b_q5",
+"s2b_q6",
+"s2b_q7",
+"s2b_q8",
+"s2b_q9",
+"s2b_q10",
+"s2c_q1",
+"s2c_q2",
+"s2c_q3",
+"s2c_q4",
+"s2c_q5",
+"s2c_q6",
+"s2d_q1",
+"s2d_q2",
+"s2d_q3",
+"s2d_q4",
+"s2d_q5",
+"s2d_q6",
+"s2d_q7",
+"s2d_q8",
+"s2d_q9",
+"s2d_q10",
+"s2d_q11",
+"s2e_q1",
+"s2e_q2",
+"s2e_q3",
+"s2e_q4",
+"s2e_q5",
+"s2e_q6",
+"s3_q1",
+"s3_q2",
+"s3_q3",
+"s3_q4",
+"s3_q5",
+"s3_q6",
+"s3_q7"
+],
+"s2a1_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s2a1_q6": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2a1_q7": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s2a1_q12": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2a1_q14": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s2a1_q17": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2b_q2": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s2b_q3": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2b_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s2b_q6": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2b_q7": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2b_q9": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2b_q10": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2c_q2": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s2c_q3": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2c_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2c_q6": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2d_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2d_q7": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2d_q9": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6"
+],
+"s2d_q11": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2e_q2": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s2e_q4": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2e_q6": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s3_q1": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4"
+],
+"s3_q2": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6"
+],
+"s3_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+]
+},
+"notes": {
+"master": {
+"s1_q1": "header\nPrincipal Investigator Name:",
+"s1_q2": "header\nEmail:",
+"s1_q3": "header\nHome Department:",
+"s1_q4": "header\nPhone:",
+"s1_q5": "header\nCo-Principal Investigator Name:",
+"s1_q6": "header\nEmail:",
+"s1_q7": "header\nHome Department:",
+"s1_q8": "header\nPhone:",
+"s1_q9": "header\nLab Manager/Research Contact Name:",
+"s1_q10": "header\nEmail:",
+"s1_q11": "header\nHome Department:",
+"s1_q12": "header\nPhone:",
+"s1_q13": "scalar · form #Q1\nPlease provide a title for your IBC registration. This is the title that will appear on your IBC approval letter, so please assure that it is representative of your research activities and materials used in your lab.",
+"s1_q14": "scalar · form #Q2\nThe review and voting actions related to your IBC registration will be documented in meeting minutes that will be publicly available on the Vanderbilt University website per NIH requirement. In order to assure that your registration adequately protects any proprietary information, please provide a response in the answer box below.",
+"s1_q15": "scalar · form #Q3\nBased on this definition, do your research activities involve the generation or use of recombinant DNA molecules? (YES/NO)",
+"s1_q16": "scalar · form #Q4\nBased on this definition, do your research activities involve the generation or use of gene drive modified organisms (GDMOs)? (YES/NO)",
+"s1_q17": "scalar · form #Q5\nDo you currently hold any CDC or USDA permits for receipt or use of biological specimens or agents? (YES/NO)",
+"s1_q18": "subpart · form #Q5.a\nIf YES, please list these here and attach a copy of the permit to your IBC submission.",
+"s1_q19": "scalar · form #Q6\nTo support World Health Organization and Centers for Disease Control directives, Vanderbilt University remains vigilant in ensuring that poliovirus potentially infectious materials (PIM) are identified, documented, and safely maintained or destroyed. Does your lab possess, use, or maintain poliovirus PIM? (YES/NO)",
+"s1_q20": "subpart · form #Q6.a\nIf YES, please describe poliovirus PIM and storage locations/configurations here.",
+"s2a1_q1": "scalar · form #Q1\nProvide a non-technical summary of the recombinant and synthetic nucleic acid use of your research program. As the IBC is comprised of faculty and community members, this should be written so that a non-scientist or layperson can understand your recombinant DNA use.",
+"s2a1_q2": "scalar · form #Q2\nIs your only use of recombinant and synthetic nucleic acids restricted to the administration of plasmids or vectors prepared externally (e.g., collaborator or commercial source) in an animal model? If YES, Biosafety will contact you.",
+"s2a1_q3": "scalar · form #Q3\nProvide a technical description of the RDNA used in your research program. Briefly describe all procedures / techniques that will result in recombinant DNA molecule generation and how these products will be used.",
+"s2a1_q4": "scalar · form #Q4\nWhat is the maximum volume of genetically modified culture that may be present in one vessel? If your lab will culture greater than 10L in one vessel, VU Biosafety will contact you for more information.",
+"s2a1_q5": "table · form #Q5\nWhat are the nucleic acid sequences of interest used as inserts for your RDNA activities? Please list all genes which will be expressed, modified, knocked down (e.g., RNAi, shRNA, etc), and/or targeted in the cells of interest.\n→ sheet 's2a1_q5'",
+"s2a1_q6": "table · form #Q6\nFor plasmids only, what genetic constructs are used for your RDNA activities? Please list these below.\n→ sheet 's2a1_q6'",
+"s2a1_q7": "table · form #Q7\nFor replication-incompetent viral vectors only, what genetic constructs are used for your RDNA activities? Please list these below.\n→ sheet 's2a1_q7'",
+"s2a1_q8": "scalar · form #Q8\nPlease summarize which genes of interest / pathways (Table 5) will be used in conjunction with viral vectors (Table 7).",
+"s2a1_q9": "scalar · form #Q9\nList below any viral vectors listed in Question 7 that will be purchased commercially as premade or ready to use viral particles. If none, indicate N/A.",
+"s2a1_q10": "scalar · form #Q10\nDoes your work (or materials in long-term storage) involve any RDNA (including RDNA that is synthetically derived) from Risk Group 3, Risk Group 4, and/or select agents? (See Appendix B of the NIH Guidelines for a list of select agents.) (YES/NO)",
+"s2a1_q11": "subpart · form #Q10.a\nIf YES, please list or comprehensively describe these nucleic acids.",
+"s2a1_q12": "table · form #Q11\nWhat cells (primary or established cell lines), microbiological agents (bacteria, yeasts, viruses, etc.) or invertebrate organisms (e.g. C. elegans, Drosophila, etc.) will be transformed, transfected, or transduced with RDNA as hosts for your RDNA activities?\n→ sheet 's2a1_q12'",
+"s2a1_q13": "scalar · form #Q12\nWhich of the above host cells or organisms are cultured in a shaking incubator and where is the shaking incubator located?",
+"s2a1_q14": "table · form #Q13\nDoes your RDNA use include any of the following animal research activities? Please complete the table below to answer this question.\n→ sheet 's2a1_q14'",
+"s2a1_q15": "scalar · form #Q14\nAside from live animal research related activities on an IACUC protocol, will your research activities require the use of sharp devices (i.e., needles, blades) in conjunction with any RDNA or RDNA-modified materials? (YES/NO)",
+"s2a1_q16": "subpart · form #Q14.a\nIf YES, please describe techniques and materials.",
+"s2a1_q17": "table · form #Q15\nWhat subsection(s) of the NIH Guidelines applies to your RDNA use and what biosafety level do you believe applies? To determine the subsection, click on this link: Section III of the NIH Guidelines and find the activity that most closely matches your research.\n→ sheet 's2a1_q17'",
+"s2b_q1": "scalar · form #Q1\nPlease provide a brief but detailed description of your research activities (50-100 words) involving the infectious agents.",
+"s2b_q2": "table · form #Q2\nPlease complete the following table regarding all infectious agents (including those you have modified) to be used in your research. Note: If you plan to genetically-modify any agents, details must be entered in Section 2A1 as well.\n→ sheet 's2b_q2'",
+"s2b_q3": "table · form #Q3\nCould any of the planned research activities involving infectious agents result in the following outcomes?\n→ sheet 's2b_q3'",
+"s2b_q4": "scalar · form #Q4\nWill your lab be generating liquid cultures of any agents listed above? (YES/NO)",
+"s2b_q5": "table · form #Q4.a\nIf YES, complete the table below. When completing this section, please add or delete rows to tables as needed.\n→ sheet 's2b_q5'",
+"s2b_q6": "table · form #Q5\nWill your in vitro procedures involving agents or specimens containing agents include any of the following? Please complete the table below.\n→ sheet 's2b_q6'",
+"s2b_q7": "table · form #Q6\nPlease complete the table below to capture any locations (other than cores) where equipment shared with other labs will be used for manipulation or propagation of infectious agents.\n→ sheet 's2b_q7'",
+"s2b_q8": "scalar · form #Q7\nWill any viable infected materials be submitted or taken to a core or shared resource facility for procedures? (YES/NO)",
+"s2b_q9": "table · form #Q7.a\nIf YES, complete the table below. When completing this section, please add or delete rows to tables as needed.\n→ sheet 's2b_q9'",
+"s2b_q10": "table · form #Q8\nWhat infectious agents will be used on animal protocols? (If none, indicate N/A in table.)\n→ sheet 's2b_q10'",
+"s2c_q1": "scalar · form #Q1\nPlease provide a brief but detailed description of your research activities (50-100 words) involving biological toxins, including working concentrations, quantities and format of materials manipulated.",
+"s2c_q2": "table · form #Q2\nWhich biological toxins are you using in your research? Please complete the table to characterize your materials. When completing this section, please add or delete rows to tables as needed.\n→ sheet 's2c_q2'",
+"s2c_q3": "table · form #Q3\nWhat toxins will be used on animal protocols? (If none, indicate N/A in table.)\n→ sheet 's2c_q3'",
+"s2c_q4": "scalar · form #Q4\nWill any biological toxins requiring a toxin safety plan be submitted or taken to a core or shared resource facility for procedures? (YES/NO)",
+"s2c_q5": "table · form #Q4.a\nIf YES, complete the table below. When completing this section, please add or delete rows to tables as needed.\n→ sheet 's2c_q5'",
+"s2c_q6": "table · form #Q5\nTO BE COMPLETED ONLY IF THE TOXIN IN USE IS A SELECT AGENT: Could any of the planned research activities involving THE TOXIN result in the following outcomes?\n→ sheet 's2c_q6'",
+"s2d_q1": "scalar · form #Q1\nPlease provide a brief description of your research activities (50-100 words) involving human-derived fluids, tissues, or cells and the research objectives that these activities support.",
+"s2d_q2": "scalar · form #Q2\nIs your use of the human-derived materials described in #1 limited to only the use of human clinical samples that are minimally processed, then biologically inactivated for analyses? (YES/NO)",
+"s2d_q3": "scalar · form #Q3\nAre any of the human-derived materials described in #1 obtained from subjects participating in an infectious disease-related study or from a population that is known/suspected to have an infectious disease?",
+"s2d_q4": "scalar · form #Q4\nAre you using viable/unfixed human-derived materials (other than cells) in your research? (YES/NO)",
+"s2d_q5": "table · form #Q4.a\nIf yes, please complete the following table. When completing this question, please add or delete rows to table as needed.\n→ sheet 's2d_q5'",
+"s2d_q6": "scalar · form #Q5\nAre you using sharp devices (i.e., needles, blades) for any procedures (other than animal procedures on an IACUC protocol) that involve human-derived materials (including human cells)? (YES/NO)",
+"s2d_q7": "table · form #Q5.a\nIf yes, please complete the following table. Please remember to include Pasteur pipettes, capillary tubes and other inherently sharp glass devices as applicable.\n→ sheet 's2d_q7'",
+"s2d_q8": "scalar · form #Q6\nAre you using human cells for activities that do NOT involve introduction of new recombinant DNA? (YES/NO)",
+"s2d_q9": "table · form #Q6.a\nIf yes, please complete the following table. Cells that have been genetically modified but not generated by your lab, such as immortalized primary cultures or stable cell lines, should be entered here.\n→ sheet 's2d_q9'",
+"s2d_q10": "scalar · form #Q7\nWill any viable human-derived materials be submitted or taken to a core or shared resource facility for procedures? (YES/NO)",
+"s2d_q11": "table · form #Q7.a\nIf YES, complete the table below. When completing this section, please add or delete rows to tables as needed.\n→ sheet 's2d_q11'",
+"s2e_q1": "scalar · form #Q1\nPlease provide a brief but detailed description of your research use of these materials (50-100 words), including any information you have regarding the infectious disease status of the materials in use.",
+"s2e_q2": "table · form #Q2\nWhat biologically-viable non-human primate-derived materials are you using in your research? Please complete the table below for the materials in use. When completing this question, please add or delete rows to table as needed.\n→ sheet 's2e_q2'",
+"s2e_q3": "scalar · form #Q3\nWill any sharp devices (i.e., needles, blades) be required for bench procedures involving the materials above? (YES/NO)",
+"s2e_q4": "table · form #Q3.a\nIf yes, please complete the following table. When completing this question, please add or delete rows to table as needed.\n→ sheet 's2e_q4'",
+"s2e_q5": "scalar · form #Q4\nWill any viable macaque-derived materials be submitted or taken to a core or shared resource facility for procedures? (YES/NO)",
+"s2e_q6": "table · form #Q4.a\nIf YES, complete the table below. When completing this section, please add or delete rows to tables as needed.\n→ sheet 's2e_q6'",
+"s3_q1": "table · form #Q1\nWhere will your team be manipulating biological materials and who manages the space? Please list all locations in the table below excluding Office of Research core or other Vanderbilt shared resource facilities.\n→ sheet 's3_q1'",
+"s3_q2": "table · form #Q2\nWhere are your actively used biological materials stored (i.e., freezers/walk-in freezers, cold rooms, liquid nitrogen dewars, refrigerators)? Please complete the table below regarding your storage of biological materials.\n→ sheet 's3_q2'",
+"s3_q3": "scalar · form #Q3\nDo you have any biological materials in long term storage that are not actively used and not captured in Sections 2A1 - 2E? (YES/NO)",
+"s3_q4": "subpart · form #Q3.a\nIf yes, please describe the nature of these materials in the box below. Include the agent name, storage configuration, storage location and how access is restricted.",
+"s3_q5": "table · form #Q4\nWill your lab members be using any of the following cutting devices in conjunction with viable biological materials?\n→ sheet 's3_q5'",
+"s3_q6": "scalar · form #Q5\nWill your lab be shipping any biological materials? (YES/NO)",
+"s3_q7": "subpart · form #Q5.a\nIf YES, describe: materials to be shipped, how frequently shipments will occur, whether the shipments are likely to be domestic, international or both, and who in the lab is currently trained/certified to ship materials.",
+"bmr_number": "form id — one row per form"
+},
+"s2a1_q5": {
+"c1": "Name of insert DNA",
+"c2": "Representative of gene family or group? (Y/N)",
+"c3": "Genus & Species origin of insert DNA",
+"c4": "Name and function of expressed protein or gene target",
+"c5": "Is gene of interest expressed, modified, or knocked-down",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2a1_q6": {
+"c1": "Name of plasmid backbone",
+"c2": "Type of plasmid (e.g., shuttle vector, expression plasmid, etc.)",
+"c3": "Description of promoter activity and/or expression pattern (e.g. constitutive, dox inducible, tissue specific, etc.)",
+"c4": "List any other genes present that will be expressed (e.g., antibiotic resistance / fluorescent reporters)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2a1_q7": {
+"c1": "Name of viral vector construct / component",
+"c2": "Class of viral vector (e.g., AAV, adenoviral, lentiviral*, baculoviral, packaging vector, etc.)*Include generation for lentiviral vectors.",
+"c3": "Host range (e.g. murine-only, human-only, mammalian, etc.)",
+"c4": "List any other genes present that will be expressed (e.g., antibiotic resistance / fluorescent reporters)",
+"c5": "Description of promoter activity and/or expression pattern (e.g. constitutive, dox inducible, tissue specific, etc.)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2a1_q12": {
+"c1": "Name of host cells or invertebrate organism",
+"c2": "Genus and Species origin of host cells",
+"c3": "Special features/roles of host cells or organism (Examples: tumor-forming, viral packaging line, attenuated strain, commonly used experimental control, etc.)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2a1_q14": {
+"c1": "Animal Activity",
+"c2": "YES/NO",
+"c3": "Species, if applicable",
+"c4": "Animal protocol(s) number, if applicable",
+"c5": "If YES, did your lab generate the RDNA?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2a1_q17": {
+"c1": "Activity",
+"c2": "Applicable Activity Reference from Section III of NIHG (use link above)",
+"c3": "BSL Recommended in NIHG",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q2": {
+"c1": "Genus/species and strain if applicable",
+"c2": "Common name/infectious disease caused",
+"c3": "Host range for infection(rodent only, mammalian, etc.)",
+"c4": "Infectious dose and route of exposure (if known)",
+"c5": "Significant features of the strain in use that impact exposure risk (e.g. antibiotic resistance, non-native species, modified strain, etc.)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q3": {
+"c1": "Outcome",
+"c2": "YES or NO",
+"c3": "If YES, which agent(s)?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q5": {
+"c1": "Agent to be cultured",
+"c2": "Maximum volume to be cultured in one vessel",
+"c3": "Maximum number of vessels cultured at one time",
+"c4": "Will glass vessels be used for culturing steps?",
+"c5": "Maximum concentration of processed agent",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q6": {
+"c1": "Risk activity",
+"c2": "Yes/No",
+"c3": "If yes, describe safety measures implemented to reduce exposure risk.",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q7": {
+"c1": "Activity Description",
+"c2": "Shared Equipment",
+"c3": "Location (Room/Building)",
+"c4": "Agents",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q9": {
+"c1": "Agent/Biomaterial Format",
+"c2": "Core/Shared Resource",
+"c3": "Procedure",
+"c4": "Performed by lab or core personnel?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2b_q10": {
+"c1": "Agent",
+"c2": "IACUC protocol #",
+"c3": "Species",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2c_q2": {
+"c1": "Toxin Name and source organism",
+"c2": "LD50 (µg/kg) including route of exposure and species)",
+"c3": "Toxin safety plan applicable? (Yes/No)",
+"c4": "Vendor and product number (Example: Sigma, D0564)",
+"c5": "Acquisition quantity and format? (example: 1 mg purified toxin in glass septum vial)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2c_q3": {
+"c1": "Toxin Name",
+"c2": "IACUC protocol #’s",
+"c3": "Species to be administered to",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2c_q5": {
+"c1": "Biotoxin & concentration",
+"c2": "Core/Shared Resource",
+"c3": "Procedure",
+"c4": "Performed by lab or core personnel?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2c_q6": {
+"c1": "Outcome",
+"c2": "YES or NO",
+"c3": "If YES, which toxin(s)?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2d_q5": {
+"c1": "What kind of body fluid or tissue?",
+"c2": "From whom were these materials acquired? (Name and institution or affiliation)",
+"c3": "What will the body fluid or tissue be used for?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2d_q7": {
+"c1": "Sharp device description (needle, scalpel, scissors, etc.)",
+"c2": "Manufacturer & Product name and/or catalog number (Ex: BD U-100)",
+"c3": "Description of use (ex: trimming tissue)",
+"c4": "Is this a safety engineered sharp? (YES/NO) If NO, see note below.",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2d_q9": {
+"c1": "Name of cell line",
+"c2": "Tissue of origin",
+"c3": "Are the cells genetically modified? (Y/N)",
+"c4": "If Yes, what is the modification?",
+"c5": "In vitro procedure description (e.g. assay, protein purification, microscopy, etc.)",
+"c6": "Administered on an IACUC protocol? (Y/N)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2d_q11": {
+"c1": "Biomaterial Format (i.e., cells, tissues, body fluids)",
+"c2": "Core/Shared Resource",
+"c3": "Procedure",
+"c4": "Performed by lab or core personnel?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2e_q2": {
+"c1": "Genus/species of source materials",
+"c2": "What kind of materials (cells, tissues, body fluid)?",
+"c3": "Who (name/institution) did you acquire the materials from?",
+"c4": "If the materials were acquired from a Vanderbilt IACUC protocol, list the protocol number.",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2e_q4": {
+"c1": "Sharp device description (needle, scalpel, scissors, etc.)",
+"c2": "Manufacturer & Product name and/or catalog number (Ex: BD U-100)",
+"c3": "Description of use (ex: trimming tissue)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2e_q6": {
+"c1": "Biomaterial Format (i.e., cells, tissues, body fluids)",
+"c2": "Core/Shared Resource",
+"c3": "Procedure",
+"c4": "Performed by lab or core personnel?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s3_q1": {
+"c1": "Room and Building",
+"c2": "Space Assignment(assigned to PI only, departmental resource, shared with collaborator, other)",
+"c3": "If space is not assigned to PI, who manages access to the space?",
+"c4": "Briefly describe all biomaterials handled in each space (i.e., human clinical samples, murine tissue, non-path E. coli, etc.)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s3_q2": {
+"c1": "Storage Device Description",
+"c2": "Location (Room & Building)",
+"c3": "Is storage device, lab or room where device is located locked? (Y/N)",
+"c4": "Is device shared with other labs? (Y/N)",
+"c5": "What kind of bio-materials are stored in device?",
+"c6": "Inventory of materials available? (Y/N)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s3_q5": {
+"c1": "Device",
+"c2": "YES or NO",
+"c3": "If YES, where is the device located and who owns it?",
+"c4": "Who provides training/qualification?",
+"c5": "What biological materials are being cut?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+}
+},
+"fields": {
+"s1_q1": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Principal Investigator Name:"
+},
+"s1_q2": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Email:"
+},
+"s1_q3": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Home Department:"
+},
+"s1_q4": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Phone:"
+},
+"s1_q5": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Co-Principal Investigator Name:"
+},
+"s1_q6": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Email:"
+},
+"s1_q7": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Home Department:"
+},
+"s1_q8": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Phone:"
+},
+"s1_q9": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Lab Manager/Research Contact Name:"
+},
+"s1_q10": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Email:"
+},
+"s1_q11": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Home Department:"
+},
+"s1_q12": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Phone:"
+},
+"s1_q13": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q1",
+"printed_label": "Please provide a title for your IBC registration. This is the title that will appear on your IBC approval letter, so please assure that it is representative of your research activities and materials used in your lab."
+},
+"s1_q14": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q2",
+"printed_label": "The review and voting actions related to your IBC registration will be documented in meeting minutes that will be publicly available on the Vanderbilt University website per NIH requirement. In order to assure that your registration adequately protects any proprietary information, please provide a response in the answer box below."
+},
+"s1_q15": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q3",
+"printed_label": "Based on this definition, do your research activities involve the generation or use of recombinant DNA molecules? (YES/NO)"
+},
+"s1_q16": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q4",
+"printed_label": "Based on this definition, do your research activities involve the generation or use of gene drive modified organisms (GDMOs)? (YES/NO)"
+},
+"s1_q17": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q5",
+"printed_label": "Do you currently hold any CDC or USDA permits for receipt or use of biological specimens or agents? (YES/NO)"
+},
+"s1_q18": {
+"kind": "subpart",
+"section": "S1",
+"printed_number": "Q5.a",
+"printed_label": "If YES, please list these here and attach a copy of the permit to your IBC submission."
+},
+"s1_q19": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q6",
+"printed_label": "To support World Health Organization and Centers for Disease Control directives, Vanderbilt University remains vigilant in ensuring that poliovirus potentially infectious materials (PIM) are identified, documented, and safely maintained or destroyed. Does your lab possess, use, or maintain poliovirus PIM? (YES/NO)"
+},
+"s1_q20": {
+"kind": "subpart",
+"section": "S1",
+"printed_number": "Q6.a",
+"printed_label": "If YES, please describe poliovirus PIM and storage locations/configurations here."
+},
+"s2a1_q1": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q1",
+"printed_label": "Provide a non-technical summary of the recombinant and synthetic nucleic acid use of your research program. As the IBC is comprised of faculty and community members, this should be written so that a non-scientist or layperson can understand your recombinant DNA use."
+},
+"s2a1_q2": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q2",
+"printed_label": "Is your only use of recombinant and synthetic nucleic acids restricted to the administration of plasmids or vectors prepared externally (e.g., collaborator or commercial source) in an animal model? If YES, Biosafety will contact you."
+},
+"s2a1_q3": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q3",
+"printed_label": "Provide a technical description of the RDNA used in your research program. Briefly describe all procedures / techniques that will result in recombinant DNA molecule generation and how these products will be used."
+},
+"s2a1_q4": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q4",
+"printed_label": "What is the maximum volume of genetically modified culture that may be present in one vessel? If your lab will culture greater than 10L in one vessel, VU Biosafety will contact you for more information."
+},
+"s2a1_q5": {
+"kind": "table",
+"section": "S2A1",
+"printed_number": "Q5",
+"printed_label": "What are the nucleic acid sequences of interest used as inserts for your RDNA activities? Please list all genes which will be expressed, modified, knocked down (e.g., RNAi, shRNA, etc), and/or targeted in the cells of interest."
+},
+"s2a1_q6": {
+"kind": "table",
+"section": "S2A1",
+"printed_number": "Q6",
+"printed_label": "For plasmids only, what genetic constructs are used for your RDNA activities? Please list these below."
+},
+"s2a1_q7": {
+"kind": "table",
+"section": "S2A1",
+"printed_number": "Q7",
+"printed_label": "For replication-incompetent viral vectors only, what genetic constructs are used for your RDNA activities? Please list these below."
+},
+"s2a1_q8": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q8",
+"printed_label": "Please summarize which genes of interest / pathways (Table 5) will be used in conjunction with viral vectors (Table 7)."
+},
+"s2a1_q9": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q9",
+"printed_label": "List below any viral vectors listed in Question 7 that will be purchased commercially as premade or ready to use viral particles. If none, indicate N/A."
+},
+"s2a1_q10": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q10",
+"printed_label": "Does your work (or materials in long-term storage) involve any RDNA (including RDNA that is synthetically derived) from Risk Group 3, Risk Group 4, and/or select agents? (See Appendix B of the NIH Guidelines for a list of select agents.) (YES/NO)"
+},
+"s2a1_q11": {
+"kind": "subpart",
+"section": "S2A1",
+"printed_number": "Q10.a",
+"printed_label": "If YES, please list or comprehensively describe these nucleic acids."
+},
+"s2a1_q12": {
+"kind": "table",
+"section": "S2A1",
+"printed_number": "Q11",
+"printed_label": "What cells (primary or established cell lines), microbiological agents (bacteria, yeasts, viruses, etc.) or invertebrate organisms (e.g. C. elegans, Drosophila, etc.) will be transformed, transfected, or transduced with RDNA as hosts for your RDNA activities?"
+},
+"s2a1_q13": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q12",
+"printed_label": "Which of the above host cells or organisms are cultured in a shaking incubator and where is the shaking incubator located?"
+},
+"s2a1_q14": {
+"kind": "table",
+"section": "S2A1",
+"printed_number": "Q13",
+"printed_label": "Does your RDNA use include any of the following animal research activities? Please complete the table below to answer this question."
+},
+"s2a1_q15": {
+"kind": "scalar",
+"section": "S2A1",
+"printed_number": "Q14",
+"printed_label": "Aside from live animal research related activities on an IACUC protocol, will your research activities require the use of sharp devices (i.e., needles, blades) in conjunction with any RDNA or RDNA-modified materials? (YES/NO)"
+},
+"s2a1_q16": {
+"kind": "subpart",
+"section": "S2A1",
+"printed_number": "Q14.a",
+"printed_label": "If YES, please describe techniques and materials."
+},
+"s2a1_q17": {
+"kind": "table",
+"section": "S2A1",
+"printed_number": "Q15",
+"printed_label": "What subsection(s) of the NIH Guidelines applies to your RDNA use and what biosafety level do you believe applies? To determine the subsection, click on this link: Section III of the NIH Guidelines and find the activity that most closely matches your research."
+},
+"s2b_q1": {
+"kind": "scalar",
+"section": "S2B",
+"printed_number": "Q1",
+"printed_label": "Please provide a brief but detailed description of your research activities (50-100 words) involving the infectious agents."
+},
+"s2b_q2": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q2",
+"printed_label": "Please complete the following table regarding all infectious agents (including those you have modified) to be used in your research. Note: If you plan to genetically-modify any agents, details must be entered in Section 2A1 as well."
+},
+"s2b_q3": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q3",
+"printed_label": "Could any of the planned research activities involving infectious agents result in the following outcomes?"
+},
+"s2b_q4": {
+"kind": "scalar",
+"section": "S2B",
+"printed_number": "Q4",
+"printed_label": "Will your lab be generating liquid cultures of any agents listed above? (YES/NO)"
+},
+"s2b_q5": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q4.a",
+"printed_label": "If YES, complete the table below. When completing this section, please add or delete rows to tables as needed."
+},
+"s2b_q6": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q5",
+"printed_label": "Will your in vitro procedures involving agents or specimens containing agents include any of the following? Please complete the table below."
+},
+"s2b_q7": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q6",
+"printed_label": "Please complete the table below to capture any locations (other than cores) where equipment shared with other labs will be used for manipulation or propagation of infectious agents."
+},
+"s2b_q8": {
+"kind": "scalar",
+"section": "S2B",
+"printed_number": "Q7",
+"printed_label": "Will any viable infected materials be submitted or taken to a core or shared resource facility for procedures? (YES/NO)"
+},
+"s2b_q9": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q7.a",
+"printed_label": "If YES, complete the table below. When completing this section, please add or delete rows to tables as needed."
+},
+"s2b_q10": {
+"kind": "table",
+"section": "S2B",
+"printed_number": "Q8",
+"printed_label": "What infectious agents will be used on animal protocols? (If none, indicate N/A in table.)"
+},
+"s2c_q1": {
+"kind": "scalar",
+"section": "S2C",
+"printed_number": "Q1",
+"printed_label": "Please provide a brief but detailed description of your research activities (50-100 words) involving biological toxins, including working concentrations, quantities and format of materials manipulated."
+},
+"s2c_q2": {
+"kind": "table",
+"section": "S2C",
+"printed_number": "Q2",
+"printed_label": "Which biological toxins are you using in your research? Please complete the table to characterize your materials. When completing this section, please add or delete rows to tables as needed."
+},
+"s2c_q3": {
+"kind": "table",
+"section": "S2C",
+"printed_number": "Q3",
+"printed_label": "What toxins will be used on animal protocols? (If none, indicate N/A in table.)"
+},
+"s2c_q4": {
+"kind": "scalar",
+"section": "S2C",
+"printed_number": "Q4",
+"printed_label": "Will any biological toxins requiring a toxin safety plan be submitted or taken to a core or shared resource facility for procedures? (YES/NO)"
+},
+"s2c_q5": {
+"kind": "table",
+"section": "S2C",
+"printed_number": "Q4.a",
+"printed_label": "If YES, complete the table below. When completing this section, please add or delete rows to tables as needed."
+},
+"s2c_q6": {
+"kind": "table",
+"section": "S2C",
+"printed_number": "Q5",
+"printed_label": "TO BE COMPLETED ONLY IF THE TOXIN IN USE IS A SELECT AGENT: Could any of the planned research activities involving THE TOXIN result in the following outcomes?"
+},
+"s2d_q1": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q1",
+"printed_label": "Please provide a brief description of your research activities (50-100 words) involving human-derived fluids, tissues, or cells and the research objectives that these activities support."
+},
+"s2d_q2": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q2",
+"printed_label": "Is your use of the human-derived materials described in #1 limited to only the use of human clinical samples that are minimally processed, then biologically inactivated for analyses? (YES/NO)"
+},
+"s2d_q3": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q3",
+"printed_label": "Are any of the human-derived materials described in #1 obtained from subjects participating in an infectious disease-related study or from a population that is known/suspected to have an infectious disease?"
+},
+"s2d_q4": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q4",
+"printed_label": "Are you using viable/unfixed human-derived materials (other than cells) in your research? (YES/NO)"
+},
+"s2d_q5": {
+"kind": "table",
+"section": "S2D",
+"printed_number": "Q4.a",
+"printed_label": "If yes, please complete the following table. When completing this question, please add or delete rows to table as needed."
+},
+"s2d_q6": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q5",
+"printed_label": "Are you using sharp devices (i.e., needles, blades) for any procedures (other than animal procedures on an IACUC protocol) that involve human-derived materials (including human cells)? (YES/NO)"
+},
+"s2d_q7": {
+"kind": "table",
+"section": "S2D",
+"printed_number": "Q5.a",
+"printed_label": "If yes, please complete the following table. Please remember to include Pasteur pipettes, capillary tubes and other inherently sharp glass devices as applicable."
+},
+"s2d_q8": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q6",
+"printed_label": "Are you using human cells for activities that do NOT involve introduction of new recombinant DNA? (YES/NO)"
+},
+"s2d_q9": {
+"kind": "table",
+"section": "S2D",
+"printed_number": "Q6.a",
+"printed_label": "If yes, please complete the following table. Cells that have been genetically modified but not generated by your lab, such as immortalized primary cultures or stable cell lines, should be entered here."
+},
+"s2d_q10": {
+"kind": "scalar",
+"section": "S2D",
+"printed_number": "Q7",
+"printed_label": "Will any viable human-derived materials be submitted or taken to a core or shared resource facility for procedures? (YES/NO)"
+},
+"s2d_q11": {
+"kind": "table",
+"section": "S2D",
+"printed_number": "Q7.a",
+"printed_label": "If YES, complete the table below. When completing this section, please add or delete rows to tables as needed."
+},
+"s2e_q1": {
+"kind": "scalar",
+"section": "S2E",
+"printed_number": "Q1",
+"printed_label": "Please provide a brief but detailed description of your research use of these materials (50-100 words), including any information you have regarding the infectious disease status of the materials in use."
+},
+"s2e_q2": {
+"kind": "table",
+"section": "S2E",
+"printed_number": "Q2",
+"printed_label": "What biologically-viable non-human primate-derived materials are you using in your research? Please complete the table below for the materials in use. When completing this question, please add or delete rows to table as needed."
+},
+"s2e_q3": {
+"kind": "scalar",
+"section": "S2E",
+"printed_number": "Q3",
+"printed_label": "Will any sharp devices (i.e., needles, blades) be required for bench procedures involving the materials above? (YES/NO)"
+},
+"s2e_q4": {
+"kind": "table",
+"section": "S2E",
+"printed_number": "Q3.a",
+"printed_label": "If yes, please complete the following table. When completing this question, please add or delete rows to table as needed."
+},
+"s2e_q5": {
+"kind": "scalar",
+"section": "S2E",
+"printed_number": "Q4",
+"printed_label": "Will any viable macaque-derived materials be submitted or taken to a core or shared resource facility for procedures? (YES/NO)"
+},
+"s2e_q6": {
+"kind": "table",
+"section": "S2E",
+"printed_number": "Q4.a",
+"printed_label": "If YES, complete the table below. When completing this section, please add or delete rows to tables as needed."
+},
+"s3_q1": {
+"kind": "table",
+"section": "S3",
+"printed_number": "Q1",
+"printed_label": "Where will your team be manipulating biological materials and who manages the space? Please list all locations in the table below excluding Office of Research core or other Vanderbilt shared resource facilities."
+},
+"s3_q2": {
+"kind": "table",
+"section": "S3",
+"printed_number": "Q2",
+"printed_label": "Where are your actively used biological materials stored (i.e., freezers/walk-in freezers, cold rooms, liquid nitrogen dewars, refrigerators)? Please complete the table below regarding your storage of biological materials."
+},
+"s3_q3": {
+"kind": "scalar",
+"section": "S3",
+"printed_number": "Q3",
+"printed_label": "Do you have any biological materials in long term storage that are not actively used and not captured in Sections 2A1 - 2E? (YES/NO)"
+},
+"s3_q4": {
+"kind": "subpart",
+"section": "S3",
+"printed_number": "Q3.a",
+"printed_label": "If yes, please describe the nature of these materials in the box below. Include the agent name, storage configuration, storage location and how access is restricted."
+},
+"s3_q5": {
+"kind": "table",
+"section": "S3",
+"printed_number": "Q4",
+"printed_label": "Will your lab members be using any of the following cutting devices in conjunction with viable biological materials?"
+},
+"s3_q6": {
+"kind": "scalar",
+"section": "S3",
+"printed_number": "Q5",
+"printed_label": "Will your lab be shipping any biological materials? (YES/NO)"
+},
+"s3_q7": {
+"kind": "subpart",
+"section": "S3",
+"printed_number": "Q5.a",
+"printed_label": "If YES, describe: materials to be shipped, how frequently shipments will occur, whether the shipments are likely to be domestic, international or both, and who in the lab is currently trained/certified to ship materials."
+}
+}
+},
+"sfc": {
+"sheets": {
+"master": [
+"bmr_number",
+"s1_q1",
+"s1_q2",
+"s1_q3",
+"s1_q4",
+"s1_q5",
+"s1_q6",
+"s1_q7",
+"s1_q8",
+"s1_q9",
+"s1_q10",
+"s1_q11",
+"s1_q12",
+"s1_q13",
+"s1_q14",
+"s1_q15",
+"s2_q1",
+"s2_q2",
+"s2_q3",
+"s2_q4",
+"s2_q5",
+"s2_q6",
+"s2_q7",
+"s2_q8",
+"s2_q9",
+"s2_q10",
+"s2_q11",
+"s2_q12",
+"s2_q13",
+"s2_q14",
+"s2_q15",
+"s2_q16",
+"s3_q1",
+"s3_q2",
+"s3_q3",
+"s3_q4",
+"s3_q5",
+"s3_q6",
+"s3_q7",
+"s3_q8",
+"s3_q9",
+"s4_q1",
+"s4_q2",
+"s4_q3",
+"s4_q4",
+"s4_q5",
+"s4_q6",
+"s4_q7",
+"s4_q8",
+"s4_q9",
+"s4_q10",
+"s4_q11",
+"s4_q12",
+"s4_q13",
+"s4_q14",
+"s4_q15",
+"s4_q16",
+"s4_q17",
+"s4_q18",
+"s4_q19",
+"s4_q20",
+"s4_q21",
+"s4_q22",
+"s4_q23",
+"s4_q24",
+"s4_q25",
+"s4_q26",
+"s4_q27",
+"s4_q28",
+"s4_q29",
+"s4_q30",
+"s4_q31",
+"s4_q32",
+"s5_q1",
+"s5_q2",
+"s5_q3",
+"s5_q4",
+"s5_q5",
+"s6_q1",
+"s6_q2",
+"s6_q3",
+"s6_q4",
+"s6_q5",
+"s7_q1",
+"s7_q2",
+"s7_q3",
+"s7_q4",
+"s7_q5",
+"s7_q6",
+"s7_q7",
+"s7_q8",
+"s7_q9",
+"s7_q10",
+"s7_q11",
+"s7_q12",
+"s7_q13",
+"s7_q14",
+"s7_q15",
+"s7_q16",
+"s7_q17",
+"s8_q1",
+"s8_q2",
+"s8_q3",
+"s8_q4",
+"s8_q5",
+"s8_q6",
+"s8_q7",
+"s8_q8",
+"s8_q9",
+"s8_q10",
+"s8_q11",
+"s8_q12",
+"s8_q13",
+"s8_q14",
+"s8_q15",
+"s8_q16",
+"s8_q17",
+"s8_q18",
+"s8_q19",
+"s8_q20"
+],
+"s1_q12": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7"
+],
+"s1_q14": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7",
+"c8"
+],
+"s1_q15": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s2_q13": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7"
+],
+"s2_q15": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7",
+"c8"
+],
+"s2_q16": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s3_q9": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6",
+"c7"
+],
+"s4_q16": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3"
+],
+"s5_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6"
+],
+"s6_q5": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6"
+],
+"s7_q10": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6"
+],
+"s7_q11": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5",
+"c6"
+],
+"s7_q13": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+],
+"s7_q16": [
+"bmr_number",
+"row_index",
+"c1",
+"c2",
+"c3",
+"c4",
+"c5"
+]
+},
+"notes": {
+"master": {
+"s1_q1": "header\nPrincipal Investigator:",
+"s1_q2": "header\nSpecies:",
+"s1_q3": "header\nIACUC protocol # (s):",
+"s1_q4": "header\nHousing Location/Facility:",
+"s1_q5": "header\nIBC registration #:",
+"s1_q6": "header\nOriginal form prepared by/Date:",
+"s1_q7": "header\nLatest revision date:",
+"s1_q8": "scalar · form #Q1\nDoes your model employ the use of animals that would require modification of commonly used handling/restraint techniques (i.e., neonates or juveniles)?",
+"s1_q9": "subpart · form #Q1.a\nIf yes, explain.",
+"s1_q10": "scalar · form #Q2\nIs there any potential for shedding of the viral vectors through secretions or excretions of the animals?",
+"s1_q11": "subpart · form #Q2.a\nIf yes, explain.",
+"s1_q12": "table · form #Q3\nIn the table below, list all viral vectors to be administered.\n→ sheet 's1_q12'",
+"s1_q13": "scalar · form #Q4\nPlease describe the secondary containment transport system to be used.",
+"s1_q14": "table · form #Q5\nPlease complete the table below for all sharp devices (other than scissors or forceps) to be used on the animal from the time of RG2/3 viral vector administration through terminal procedures.\n→ sheet 's1_q14'",
+"s1_q15": "table · form #Q6\nPlease complete the table below to describe the containment practices that your procedures will employ.\n→ sheet 's1_q15'",
+"s2_q1": "header\nPrincipal Investigator:",
+"s2_q2": "header\nSpecies:",
+"s2_q3": "header\nIACUC protocol # (s):",
+"s2_q4": "header\nHousing Location/Facility:",
+"s2_q5": "header\nIBC registration #:",
+"s2_q6": "header\nOriginal form prepared by/Date:",
+"s2_q7": "header\nLatest revision date:",
+"s2_q8": "scalar · form #Q1\nWhat form of cancer (and/or what disease process) is being studied using the models listed on this form?",
+"s2_q9": "scalar · form #Q2\nDoes your model employ the use of transgenic mice that contain human gene inserts?",
+"s2_q10": "subpart · form #Q2.a\nIf YES, briefly describe the modification.",
+"s2_q11": "scalar · form #Q3\nAre any of the cells to be administered from sources known or suspected to be infected with bloodborne pathogens?",
+"s2_q12": "subpart · form #Q3.a\nIf YES, provide details.",
+"s2_q13": "table · form #Q4\nIn the table below, list all human cells to be administered. (If using unmodified cells, simply state \"N/A\" in the last 3 columns; add rows as needed.)\n→ sheet 's2_q13'",
+"s2_q14": "scalar · form #Q5\nPlease describe the secondary containment transport system to be used.",
+"s2_q15": "table · form #Q6\nPlease complete the table below for all sharp devices (other than scissors or forceps) to be used on the animal from the time of cell administration through terminal procedures.\n→ sheet 's2_q15'",
+"s2_q16": "table · form #Q7\nPlease complete the table below to describe the containment practices that your procedures will employ.\n→ sheet 's2_q16'",
+"s3_q1": "header\nPrincipal Investigator:",
+"s3_q2": "header\nPrepared by/date:",
+"s3_q3": "header\nIACUC number(s):",
+"s3_q4": "header\nIBC Number:",
+"s3_q5": "header\nHazardous agent approval #: (to be completed by BSO)",
+"s3_q6": "header\nSpecies:",
+"s3_q7": "header\nCell preparation location:",
+"s3_q8": "header\nHousing location:",
+"s3_q9": "table · form #Q1\nCell description\n→ sheet 's3_q9'",
+"s4_q1": "header\nProcedure title:",
+"s4_q2": "header\nLatest validation/verification completed by/date:",
+"s4_q3": "header\nValidation/verification description:",
+"s4_q4": "header\nName Biological Toxin/Venom:",
+"s4_q5": "header\nVendor Name:",
+"s4_q6": "header\nProduct ID/Catalog Number:",
+"s4_q7": "header\nAnimal protocol # (if applicable):",
+"s4_q8": "header\nStorage Location (Room#/Building):",
+"s4_q9": "header\nLocation where material will be handled:",
+"s4_q10": "header\nPrincipal Investigator:",
+"s4_q11": "header\nDepartment:",
+"s4_q12": "header\nPhone:",
+"s4_q13": "header\nEmail:",
+"s4_q14": "header\nToxin Mentor:",
+"s4_q15": "header\nTitle:",
+"s4_q16": "table · form #Q1\nWho will be handling this material? The following lab personnel are authorized toxin users and acknowledge that they have read this document and will adhere to all regulatory policies and safety procedures including completion of appropriate training.\n→ sheet 's4_q16'",
+"s4_q17": "scalar · form #Q2\nBasic Description of Research Use of Materials Provide a brief summary of the proposed use of toxin for your research purposes. Please provide quantity and format of toxin to be obtained and how this material is packaged as received. (NOTE: If dry toxin to be used is packaged in a screwtop vial instead of a septum vial, please provide a justification/rationale in your description.) Please describe the necessary manipulations including any need for the use of sharps or glass, manipulations involving dry powders, etc.",
+"s4_q18": "scalar · form #Q3\nWhere is the toxin located and how is it secured?",
+"s4_q19": "scalar · form #Q4\nWhere is the inventory log and when does it need to be completed?",
+"s4_q20": "scalar · form #Q5\nWhich hood or BSC is designated for toxin use?",
+"s4_q21": "scalar · form #Q6\nHow is the toxin secondarily contained to prevent a spill?",
+"s4_q22": "scalar · form #Q7\nWhat surface decontaminant can be used for treating surfaces that may have been contaminated with toxin? How is it prepared, and what is the contact time?",
+"s4_q23": "scalar · form #Q8\nWhat personal protective equipment must be worn, for what tasks, and where do you get it?",
+"s4_q24": "scalar · form #Q9\nWhat sharps will need to be used for this procedure?",
+"s4_q25": "scalar · form #Q10\nWhat specific safe sharps handling techniques apply to this procedure?",
+"s4_q26": "scalar · form #Q11\nHow is solid, non-sharps waste to be collected and treated for disposal? (Waste will either be treated by autoclave or submitted to VU Chemical Waste.)",
+"s4_q27": "scalar · form #Q12\nAre there specific post-exposure actions to be followed as prescribed by Occupational Health? If YES, what are they?",
+"s4_q28": "scalar · form #Q13\nSUPPLIES NEEDED FOR PROCEDURE (Include or reference safety supplies mentioned in previous sections)",
+"s4_q29": "scalar · form #Q14\nSET-UP & PRE-CHECKS (This should include safety practice actions such as advance notification of lab staff, hood/BSC setup, equipment checks, etc.)",
+"s4_q30": "scalar · form #Q15\nPROCEDURAL STEPS",
+"s4_q31": "scalar · form #Q16\nCLEAN-UP & RECORDKEEPING (Include waste collection, area decon, inventory records, etc.)",
+"s4_q32": "scalar · form #Q17\nPRINCIPAL INVESTIGATOR ACKNOWLEDGEMENT OF RESPONSIBILITIES RELATED TO SELECT AGENT TOXIN POSSESSION Principal Investigator Signature/Date",
+"s5_q1": "header\nPrincipal Investigator:",
+"s5_q2": "header\nPrepared by/date:",
+"s5_q3": "header\nIACUC number(s):",
+"s5_q4": "header\nIBC Number:",
+"s5_q5": "table · form #Q1\nTransgenic rodent description\n→ sheet 's5_q5'",
+"s6_q1": "header\nPrincipal Investigator:",
+"s6_q2": "header\nPrepared by/date:",
+"s6_q3": "header\nIACUC number(s):",
+"s6_q4": "header\nIBC Number:",
+"s6_q5": "table · form #Q1\nTransgenic animal description\n→ sheet 's6_q5'",
+"s7_q1": "header\nIACUC #:",
+"s7_q2": "header\nPrincipal Investigator:",
+"s7_q3": "header\nSpecies:",
+"s7_q4": "header\nAgent(s):",
+"s7_q5": "header\nHousing location:",
+"s7_q6": "header\nMaximum anticipated animals/cages on study at any one time:",
+"s7_q7": "header\nPrepared by/Date:",
+"s7_q8": "header\nUnique features of species or special housing considerations:",
+"s7_q9": "scalar · form #Q1\nPlease provide one paragraph in the box below that briefly describes the purpose of the use of the agent on the study and the research question to be answered.",
+"s7_q10": "table · form #Q2\nIn the table below, please describe the challenge agents, methods of administration and doses.\n→ sheet 's7_q10'",
+"s7_q11": "table · form #Q3\nIn the table below, please outline time points and data collection activities from the point of challenge through terminal procedures. Data collection activities would include weights, body fluid collection, drug administration, pulse oximetry, imaging, tissue harvest, etc.)\n→ sheet 's7_q11'",
+"s7_q12": "subpart · form #Q3.a\nIf studies require these procedures to be done outside of a BSC, a rationale and containment alternative must be outlined in the box below. This response can and should be prepared in conjunction with VEHS BACS.",
+"s7_q13": "table · form #Q4\nIn the table below, please list all sharp devices (i.e., items sharp enough to puncture skin) used on the protocol. (Please note that the use of slip tip needles and blades that are not mounted on a handle should not be used on studies involving infectious agents, recombinant DNA or other research-introduced hazards.)\n→ sheet 's7_q13'",
+"s7_q14": "scalar · form #Q5\nDoes this protocol require you to bring any hazardous agents (other than the biological agent) into the ABSL-2 area in order to support study activities?",
+"s7_q15": "subpart · form #Q5.a\nIf YES, describe what you are bringing in and for what purpose in the box below. Also address whether or not the hazardous agent is stored in the animal facility.",
+"s7_q16": "table · form #Q6\nIn the table below, please list all personnel who are currently approved to work on this protocol, define their role and their proficiency for that role.\n→ sheet 's7_q16'",
+"s7_q17": "scalar · form #Q7\nPrincipal Investigator Signature & Date:",
+"s8_q1": "header\nMDM Description:",
+"s8_q2": "header\nPrepared by/date:",
+"s8_q3": "header\nCorresponds to SOP:",
+"s8_q4": "header\nReviewed by/date:",
+"s8_q5": "scalar · form #Q1\n1. Macaque-derived materials (MDM) should be shipped or delivered directly to the lab where they will be stored. (They should not be shipped/delivered to administrative offices or Station B.) Packaged materials should be received at the lab by a lab member who has met the requirements for MDM handling. Receipt of MDM should be planned and communicated ahead of time to lab members who may be in the lab on the day of receipt so they can plan accordingly.",
+"s8_q6": "scalar · form #Q2\n2. If the package will be immediately stored as delivered, the person handling the package should verify that storage space is available in a lab-dedicated lockable device before MDM receipt. The storage unit must be locked and a “herpes B risk materials in storage” posting displayed on the device. Labeling of the package as MDM is also needed. NOTE: Do not place damaged/leaking packages in storage, If the package is damaged or compromised when received, the package needs to be opened and contents repacked or discarded. Contact VU Biosafety for assistance and to provide notification of the compromised shipment/transport.",
+"s8_q7": "scalar · form #Q3\n3. If the package will be opened before storage: a. The area where the package will be handled should be posted with “Herpes B Risk” signage (to be provided by VU Biosafety). Action should be taken to assure that the sink and eyewash are accessible and functional. The team should verify that the Herpes B Exposure Response Packet is available. b. The person who will open the package should prepare the biosafety cabinet or dedicated bench area that will be used for this purpose; remove non-essential items; place disinfectant (minimally virucidal; tuberculocidal recommended), absorbent towels, and a waste receptacle lined with a biohazard bag at the workstation along with other items needed for the task. c. Prior to opening the package, the person who will open the package should inspect and don a disposable, fluid-resistant body covering with gathered cuffs, a pair of under gloves, a pair of over gloves. Safety glasses must be worn if MDM or MDM-contaminated wastes will be handled outside a BSC. d. Metal blades should be avoided for opening a shipping package; use blunted devices if possible. Once samples are removed from the shipping box, they should be placed in an appropriate leakproof secondary container with a secure lid for storage if that’s the terminal step of the task. e. Category B shipping boxes should not be reused and should be bagged and discarded as biohazardous waste.",
+"s8_q8": "scalar · form #Q4\n1.a. The area where the work will occur should be posted with “Herpes B Risk” signage. Equipment level postings may be applicable based on activities.VU Biosafety will provide guidance and signage needed.",
+"s8_q9": "scalar · form #Q5\n1.b. Action should be taken to assure that the sink and eyewash are accessible and functional. The team should verify that the Herpes B Exposure Response Packet is available.",
+"s8_q10": "scalar · form #Q6\n1.c. Persons who will perform work with MDM should prepare the biosafety cabinet or dedicated bench area that will be used for this purpose; remove non-essential items; place disinfectant (minimally virucidal; tuberculocidal recommended), absorbent towels, and a waste receptacle lined with a biohazard bag at the workstation along with other items needed for the task.",
+"s8_q11": "scalar · form #Q7\n1.d. Prior to retrieving MDM from storage, persons who will handle these materials should inspect and don a disposable, fluid-resistant body covering with gathered cuffs, a pair of under gloves and a pair of over gloves. Safety glasses must be worn if MDM or MDM-contaminated wastes will be handled outside a BSC.",
+"s8_q12": "scalar · form #Q8\n2. Aerosol generating activities need to be carried out in a biosafety cabinet unless otherwise approved by the IBC. a. Viable materials that require centrifugation must be loaded and unloaded into safety cups or sealed rotors inside the BSC. b. Homogenization devices should be placed inside the BSC for operation unless they have an aerosol containment system.",
+"s8_q13": "scalar · form #Q9\n3. Primary containers of MDM should be closed and secondarily contained for movement from one workstation to another within the lab space to avoid the possibility for a spill.",
+"s8_q14": "scalar · form #Q10\n4. Sharps should be eliminated if possible. When necessary, sharps designed to minimize handling steps will be selected, and persons performing tasks with sharps will complete a biohazard-free qualification exercise with the device prior to use with MDM.",
+"s8_q15": "scalar · form #Q11\n5. Glass devices should be eliminated if possible. Plastic or Teflon-coated alternatives are less likely to present a cut/puncture hazard and should be used whenever possible.",
+"s8_q16": "scalar · form #Q12\n6. Solid, non-sharps waste generated during MDM processing (including tissue residues) will be collected in a manner that will not allow free liquids to be present, nor bags to be punctured by devices with hard edges. To accomplish this, lab should plan to absorb or pour off liquids and use a cardboard or hard plastic liner in their biohazard bags to eliminate the bag puncture risk.",
+"s8_q17": "scalar · form #Q13\n7. Whole tissues, organs or anatomical parts must be collected separately, double-bagged and stored in a leakproof secondary container in cold storage while awaiting disposal. Disposal of these wastes will be done only through VU Biosafety.",
+"s8_q18": "scalar · form #Q14\n8. All procedure consumables including PPE and wipes used in disinfection should be collected and discarded as biohazardous waste unless stated otherwise in the lab-specific practices.",
+"s8_q19": "scalar · form #Q15\n9. At the conclusion of procedures, all surfaces and items that came in contact with MDM should be cleaned and disinfected following the manufacturer’s instructions.",
+"s8_q20": "scalar · form #Q16\n10. Once MDM work is complete and the area thoroughly disinfected, the biohazard bag of consumables should be closed and placed in the lab’s shipping container. Herpes B risk signage and equipment postings should then be removed so that all are aware that this specific hazard has been removed.",
+"bmr_number": "form id — one row per form"
+},
+"s1_q12": {
+"c1": "Protocol #",
+"c2": "Name of viral vector construct",
+"c3": "Plasmid or viral vector backbone (i.e., pLenti6, Stratagene)",
+"c4": "Name & function of inserted DNA",
+"c5": "Is backbone replication deficient? (Y/N)",
+"c6": "Was the vector made in your lab? (Y/N)",
+"c7": "Method of administration",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s1_q14": {
+"c1": "Device Description (include brand, name and product #)",
+"c2": "Procedural use",
+"c3": "Self-shielding",
+"c4": "Luer-lock",
+"c5": "Fixed needle",
+"c6": "Fixed blade",
+"c7": "Other",
+"c8": "If device is NOT self-shielding, please provide rationale/necessity for use of device configuration selected.",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s1_q15": {
+"c1": "Biocontainment Practice",
+"c2": "Vector Administration",
+"c3": "Cell/tissue Harvest",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2_q13": {
+"c1": "Protocol #",
+"c2": "Cell name AND tissue source",
+"c3": "Route of administration",
+"c4": "Dose",
+"c5": "Vector/ Construct backbone",
+"c6": "Name & function of insert",
+"c7": "Who modified the cells?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2_q15": {
+"c1": "Device Description (include brand, name and product #)",
+"c2": "Procedural use",
+"c3": "Self-shielding",
+"c4": "Luer-lock",
+"c5": "Fixed needle",
+"c6": "Fixed blade",
+"c7": "Slip-Tip",
+"c8": "Rationale – to be completed if device is NOT self-shielding OR if a slip-tip must be used.",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s2_q16": {
+"c1": "Biocontainment Practice",
+"c2": "In vivo cell administration",
+"c3": "Cell/tissue Harvest (Terminal Procedures)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s3_q9": {
+"c1": "Protocol #",
+"c2": "Name of modified cells and species of origin",
+"c3": "Method of modification (See list below table)",
+"c4": "Name of vector backbone used for modification",
+"c5": "Were the modified cells made in your lab? (Y/N)",
+"c6": "Name & function of inserted DNA",
+"c7": "Method of administration (See list below table)",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s4_q16": {
+"c1": "Lab Personnel Name",
+"c2": "Personnel ID Number",
+"c3": "Signature",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s5_q5": {
+"c1": "Name of Transgenic Rodent Line",
+"c2": "Species of Transgenic Rodent Line",
+"c3": "Vector backbone used to make Transgenic",
+"c4": "Promoter of Vector backbone",
+"c5": "Facility used to make Transgenic Rodent",
+"c6": "Name & function of inserted DNA",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s6_q5": {
+"c1": "Name of Transgenic Animal Line",
+"c2": "Species of Transgenic Animal Line",
+"c3": "Vector backbone used to make Transgenic",
+"c4": "Promoter of Vector backbone",
+"c5": "Facility used to make Transgenic Animal/Institution Transgenic Animal Obtained from",
+"c6": "Name & function of inserted DNA",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s7_q10": {
+"c1": "Agent (including strain)",
+"c2": "Contains RDNA? (Y/N)",
+"c3": "If RDNA, describe nature of modification",
+"c4": "If RDNA, who modified the agent?",
+"c5": "Route of administration",
+"c6": "Concentration/volume",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s7_q11": {
+"c1": "Day/Hour",
+"c2": "Activity",
+"c3": "Performed in a biosafety cabinet (BSC)?*",
+"c4": "Performed in the ABSL-2 area?",
+"c5": "If not in the ABSL-2 area, where are the procedures performed?",
+"c6": "Who is performing the procedure?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s7_q13": {
+"c1": "Device (manufacturer’s product name)",
+"c2": "Task (i.e., injection, blood collection, tissue harvest, etc.)",
+"c3": "If injection administered, what is being injected?",
+"c4": "What are the safety features of the device? (i.e., luer lock, integrated needle, retractable needle, shielded needle or blade, etc.)",
+"c5": "If the device does not have a safety feature, please provide rationale for why a device without a safety feature needs to be used?",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+},
+"s7_q16": {
+"c1": "Name",
+"c2": "Tasks they perform (challenge, body fluid collection, general observations, tissue harvest, etc.)",
+"c3": "How was proficiency evaluated?",
+"c4": "Who evaluated proficiency?",
+"c5": "Date of evaluation",
+"bmr_number": "form id — join key back to master",
+"row_index": "1-based row number within this form's table"
+}
+},
+"fields": {
+"s1_q1": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s1_q2": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Species:"
+},
+"s1_q3": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "IACUC protocol # (s):"
+},
+"s1_q4": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Housing Location/Facility:"
+},
+"s1_q5": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "IBC registration #:"
+},
+"s1_q6": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Original form prepared by/Date:"
+},
+"s1_q7": {
+"kind": "header",
+"section": "S1",
+"printed_number": "",
+"printed_label": "Latest revision date:"
+},
+"s1_q8": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q1",
+"printed_label": "Does your model employ the use of animals that would require modification of commonly used handling/restraint techniques (i.e., neonates or juveniles)?"
+},
+"s1_q9": {
+"kind": "subpart",
+"section": "S1",
+"printed_number": "Q1.a",
+"printed_label": "If yes, explain."
+},
+"s1_q10": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q2",
+"printed_label": "Is there any potential for shedding of the viral vectors through secretions or excretions of the animals?"
+},
+"s1_q11": {
+"kind": "subpart",
+"section": "S1",
+"printed_number": "Q2.a",
+"printed_label": "If yes, explain."
+},
+"s1_q12": {
+"kind": "table",
+"section": "S1",
+"printed_number": "Q3",
+"printed_label": "In the table below, list all viral vectors to be administered."
+},
+"s1_q13": {
+"kind": "scalar",
+"section": "S1",
+"printed_number": "Q4",
+"printed_label": "Please describe the secondary containment transport system to be used."
+},
+"s1_q14": {
+"kind": "table",
+"section": "S1",
+"printed_number": "Q5",
+"printed_label": "Please complete the table below for all sharp devices (other than scissors or forceps) to be used on the animal from the time of RG2/3 viral vector administration through terminal procedures."
+},
+"s1_q15": {
+"kind": "table",
+"section": "S1",
+"printed_number": "Q6",
+"printed_label": "Please complete the table below to describe the containment practices that your procedures will employ."
+},
+"s2_q1": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s2_q2": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "Species:"
+},
+"s2_q3": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "IACUC protocol # (s):"
+},
+"s2_q4": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "Housing Location/Facility:"
+},
+"s2_q5": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "IBC registration #:"
+},
+"s2_q6": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "Original form prepared by/Date:"
+},
+"s2_q7": {
+"kind": "header",
+"section": "S2",
+"printed_number": "",
+"printed_label": "Latest revision date:"
+},
+"s2_q8": {
+"kind": "scalar",
+"section": "S2",
+"printed_number": "Q1",
+"printed_label": "What form of cancer (and/or what disease process) is being studied using the models listed on this form?"
+},
+"s2_q9": {
+"kind": "scalar",
+"section": "S2",
+"printed_number": "Q2",
+"printed_label": "Does your model employ the use of transgenic mice that contain human gene inserts?"
+},
+"s2_q10": {
+"kind": "subpart",
+"section": "S2",
+"printed_number": "Q2.a",
+"printed_label": "If YES, briefly describe the modification."
+},
+"s2_q11": {
+"kind": "scalar",
+"section": "S2",
+"printed_number": "Q3",
+"printed_label": "Are any of the cells to be administered from sources known or suspected to be infected with bloodborne pathogens?"
+},
+"s2_q12": {
+"kind": "subpart",
+"section": "S2",
+"printed_number": "Q3.a",
+"printed_label": "If YES, provide details."
+},
+"s2_q13": {
+"kind": "table",
+"section": "S2",
+"printed_number": "Q4",
+"printed_label": "In the table below, list all human cells to be administered. (If using unmodified cells, simply state \"N/A\" in the last 3 columns; add rows as needed.)"
+},
+"s2_q14": {
+"kind": "scalar",
+"section": "S2",
+"printed_number": "Q5",
+"printed_label": "Please describe the secondary containment transport system to be used."
+},
+"s2_q15": {
+"kind": "table",
+"section": "S2",
+"printed_number": "Q6",
+"printed_label": "Please complete the table below for all sharp devices (other than scissors or forceps) to be used on the animal from the time of cell administration through terminal procedures."
+},
+"s2_q16": {
+"kind": "table",
+"section": "S2",
+"printed_number": "Q7",
+"printed_label": "Please complete the table below to describe the containment practices that your procedures will employ."
+},
+"s3_q1": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s3_q2": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "Prepared by/date:"
+},
+"s3_q3": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "IACUC number(s):"
+},
+"s3_q4": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "IBC Number:"
+},
+"s3_q5": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "Hazardous agent approval #: (to be completed by BSO)"
+},
+"s3_q6": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "Species:"
+},
+"s3_q7": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "Cell preparation location:"
+},
+"s3_q8": {
+"kind": "header",
+"section": "S3",
+"printed_number": "",
+"printed_label": "Housing location:"
+},
+"s3_q9": {
+"kind": "table",
+"section": "S3",
+"printed_number": "Q1",
+"printed_label": "Cell description"
+},
+"s4_q1": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Procedure title:"
+},
+"s4_q2": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Latest validation/verification completed by/date:"
+},
+"s4_q3": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Validation/verification description:"
+},
+"s4_q4": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Name Biological Toxin/Venom:"
+},
+"s4_q5": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Vendor Name:"
+},
+"s4_q6": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Product ID/Catalog Number:"
+},
+"s4_q7": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Animal protocol # (if applicable):"
+},
+"s4_q8": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Storage Location (Room#/Building):"
+},
+"s4_q9": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Location where material will be handled:"
+},
+"s4_q10": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s4_q11": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Department:"
+},
+"s4_q12": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Phone:"
+},
+"s4_q13": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Email:"
+},
+"s4_q14": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Toxin Mentor:"
+},
+"s4_q15": {
+"kind": "header",
+"section": "S4",
+"printed_number": "",
+"printed_label": "Title:"
+},
+"s4_q16": {
+"kind": "table",
+"section": "S4",
+"printed_number": "Q1",
+"printed_label": "Who will be handling this material? The following lab personnel are authorized toxin users and acknowledge that they have read this document and will adhere to all regulatory policies and safety procedures including completion of appropriate training."
+},
+"s4_q17": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q2",
+"printed_label": "Basic Description of Research Use of Materials Provide a brief summary of the proposed use of toxin for your research purposes. Please provide quantity and format of toxin to be obtained and how this material is packaged as received. (NOTE: If dry toxin to be used is packaged in a screwtop vial instead of a septum vial, please provide a justification/rationale in your description.) Please describe the necessary manipulations including any need for the use of sharps or glass, manipulations involving dry powders, etc."
+},
+"s4_q18": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q3",
+"printed_label": "Where is the toxin located and how is it secured?"
+},
+"s4_q19": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q4",
+"printed_label": "Where is the inventory log and when does it need to be completed?"
+},
+"s4_q20": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q5",
+"printed_label": "Which hood or BSC is designated for toxin use?"
+},
+"s4_q21": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q6",
+"printed_label": "How is the toxin secondarily contained to prevent a spill?"
+},
+"s4_q22": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q7",
+"printed_label": "What surface decontaminant can be used for treating surfaces that may have been contaminated with toxin? How is it prepared, and what is the contact time?"
+},
+"s4_q23": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q8",
+"printed_label": "What personal protective equipment must be worn, for what tasks, and where do you get it?"
+},
+"s4_q24": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q9",
+"printed_label": "What sharps will need to be used for this procedure?"
+},
+"s4_q25": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q10",
+"printed_label": "What specific safe sharps handling techniques apply to this procedure?"
+},
+"s4_q26": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q11",
+"printed_label": "How is solid, non-sharps waste to be collected and treated for disposal? (Waste will either be treated by autoclave or submitted to VU Chemical Waste.)"
+},
+"s4_q27": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q12",
+"printed_label": "Are there specific post-exposure actions to be followed as prescribed by Occupational Health? If YES, what are they?"
+},
+"s4_q28": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q13",
+"printed_label": "SUPPLIES NEEDED FOR PROCEDURE (Include or reference safety supplies mentioned in previous sections)"
+},
+"s4_q29": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q14",
+"printed_label": "SET-UP & PRE-CHECKS (This should include safety practice actions such as advance notification of lab staff, hood/BSC setup, equipment checks, etc.)"
+},
+"s4_q30": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q15",
+"printed_label": "PROCEDURAL STEPS"
+},
+"s4_q31": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q16",
+"printed_label": "CLEAN-UP & RECORDKEEPING (Include waste collection, area decon, inventory records, etc.)"
+},
+"s4_q32": {
+"kind": "scalar",
+"section": "S4",
+"printed_number": "Q17",
+"printed_label": "PRINCIPAL INVESTIGATOR ACKNOWLEDGEMENT OF RESPONSIBILITIES RELATED TO SELECT AGENT TOXIN POSSESSION Principal Investigator Signature/Date"
+},
+"s5_q1": {
+"kind": "header",
+"section": "S5",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s5_q2": {
+"kind": "header",
+"section": "S5",
+"printed_number": "",
+"printed_label": "Prepared by/date:"
+},
+"s5_q3": {
+"kind": "header",
+"section": "S5",
+"printed_number": "",
+"printed_label": "IACUC number(s):"
+},
+"s5_q4": {
+"kind": "header",
+"section": "S5",
+"printed_number": "",
+"printed_label": "IBC Number:"
+},
+"s5_q5": {
+"kind": "table",
+"section": "S5",
+"printed_number": "Q1",
+"printed_label": "Transgenic rodent description"
+},
+"s6_q1": {
+"kind": "header",
+"section": "S6",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s6_q2": {
+"kind": "header",
+"section": "S6",
+"printed_number": "",
+"printed_label": "Prepared by/date:"
+},
+"s6_q3": {
+"kind": "header",
+"section": "S6",
+"printed_number": "",
+"printed_label": "IACUC number(s):"
+},
+"s6_q4": {
+"kind": "header",
+"section": "S6",
+"printed_number": "",
+"printed_label": "IBC Number:"
+},
+"s6_q5": {
+"kind": "table",
+"section": "S6",
+"printed_number": "Q1",
+"printed_label": "Transgenic animal description"
+},
+"s7_q1": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "IACUC #:"
+},
+"s7_q2": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Principal Investigator:"
+},
+"s7_q3": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Species:"
+},
+"s7_q4": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Agent(s):"
+},
+"s7_q5": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Housing location:"
+},
+"s7_q6": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Maximum anticipated animals/cages on study at any one time:"
+},
+"s7_q7": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Prepared by/Date:"
+},
+"s7_q8": {
+"kind": "header",
+"section": "S7",
+"printed_number": "",
+"printed_label": "Unique features of species or special housing considerations:"
+},
+"s7_q9": {
+"kind": "scalar",
+"section": "S7",
+"printed_number": "Q1",
+"printed_label": "Please provide one paragraph in the box below that briefly describes the purpose of the use of the agent on the study and the research question to be answered."
+},
+"s7_q10": {
+"kind": "table",
+"section": "S7",
+"printed_number": "Q2",
+"printed_label": "In the table below, please describe the challenge agents, methods of administration and doses."
+},
+"s7_q11": {
+"kind": "table",
+"section": "S7",
+"printed_number": "Q3",
+"printed_label": "In the table below, please outline time points and data collection activities from the point of challenge through terminal procedures. Data collection activities would include weights, body fluid collection, drug administration, pulse oximetry, imaging, tissue harvest, etc.)"
+},
+"s7_q12": {
+"kind": "subpart",
+"section": "S7",
+"printed_number": "Q3.a",
+"printed_label": "If studies require these procedures to be done outside of a BSC, a rationale and containment alternative must be outlined in the box below. This response can and should be prepared in conjunction with VEHS BACS."
+},
+"s7_q13": {
+"kind": "table",
+"section": "S7",
+"printed_number": "Q4",
+"printed_label": "In the table below, please list all sharp devices (i.e., items sharp enough to puncture skin) used on the protocol. (Please note that the use of slip tip needles and blades that are not mounted on a handle should not be used on studies involving infectious agents, recombinant DNA or other research-introduced hazards.)"
+},
+"s7_q14": {
+"kind": "scalar",
+"section": "S7",
+"printed_number": "Q5",
+"printed_label": "Does this protocol require you to bring any hazardous agents (other than the biological agent) into the ABSL-2 area in order to support study activities?"
+},
+"s7_q15": {
+"kind": "subpart",
+"section": "S7",
+"printed_number": "Q5.a",
+"printed_label": "If YES, describe what you are bringing in and for what purpose in the box below. Also address whether or not the hazardous agent is stored in the animal facility."
+},
+"s7_q16": {
+"kind": "table",
+"section": "S7",
+"printed_number": "Q6",
+"printed_label": "In the table below, please list all personnel who are currently approved to work on this protocol, define their role and their proficiency for that role."
+},
+"s7_q17": {
+"kind": "scalar",
+"section": "S7",
+"printed_number": "Q7",
+"printed_label": "Principal Investigator Signature & Date:"
+},
+"s8_q1": {
+"kind": "header",
+"section": "S8",
+"printed_number": "",
+"printed_label": "MDM Description:"
+},
+"s8_q2": {
+"kind": "header",
+"section": "S8",
+"printed_number": "",
+"printed_label": "Prepared by/date:"
+},
+"s8_q3": {
+"kind": "header",
+"section": "S8",
+"printed_number": "",
+"printed_label": "Corresponds to SOP:"
+},
+"s8_q4": {
+"kind": "header",
+"section": "S8",
+"printed_number": "",
+"printed_label": "Reviewed by/date:"
+},
+"s8_q5": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q1",
+"printed_label": "1. Macaque-derived materials (MDM) should be shipped or delivered directly to the lab where they will be stored. (They should not be shipped/delivered to administrative offices or Station B.) Packaged materials should be received at the lab by a lab member who has met the requirements for MDM handling. Receipt of MDM should be planned and communicated ahead of time to lab members who may be in the lab on the day of receipt so they can plan accordingly."
+},
+"s8_q6": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q2",
+"printed_label": "2. If the package will be immediately stored as delivered, the person handling the package should verify that storage space is available in a lab-dedicated lockable device before MDM receipt. The storage unit must be locked and a “herpes B risk materials in storage” posting displayed on the device. Labeling of the package as MDM is also needed. NOTE: Do not place damaged/leaking packages in storage, If the package is damaged or compromised when received, the package needs to be opened and contents repacked or discarded. Contact VU Biosafety for assistance and to provide notification of the compromised shipment/transport."
+},
+"s8_q7": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q3",
+"printed_label": "3. If the package will be opened before storage: a. The area where the package will be handled should be posted with “Herpes B Risk” signage (to be provided by VU Biosafety). Action should be taken to assure that the sink and eyewash are accessible and functional. The team should verify that the Herpes B Exposure Response Packet is available. b. The person who will open the package should prepare the biosafety cabinet or dedicated bench area that will be used for this purpose; remove non-essential items; place disinfectant (minimally virucidal; tuberculocidal recommended), absorbent towels, and a waste receptacle lined with a biohazard bag at the workstation along with other items needed for the task. c. Prior to opening the package, the person who will open the package should inspect and don a disposable, fluid-resistant body covering with gathered cuffs, a pair of under gloves, a pair of over gloves. Safety glasses must be worn if MDM or MDM-contaminated wastes will be handled outside a BSC. d. Metal blades should be avoided for opening a shipping package; use blunted devices if possible. Once samples are removed from the shipping box, they should be placed in an appropriate leakproof secondary container with a secure lid for storage if that’s the terminal step of the task. e. Category B shipping boxes should not be reused and should be bagged and discarded as biohazardous waste."
+},
+"s8_q8": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q4",
+"printed_label": "1.a. The area where the work will occur should be posted with “Herpes B Risk” signage. Equipment level postings may be applicable based on activities.VU Biosafety will provide guidance and signage needed."
+},
+"s8_q9": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q5",
+"printed_label": "1.b. Action should be taken to assure that the sink and eyewash are accessible and functional. The team should verify that the Herpes B Exposure Response Packet is available."
+},
+"s8_q10": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q6",
+"printed_label": "1.c. Persons who will perform work with MDM should prepare the biosafety cabinet or dedicated bench area that will be used for this purpose; remove non-essential items; place disinfectant (minimally virucidal; tuberculocidal recommended), absorbent towels, and a waste receptacle lined with a biohazard bag at the workstation along with other items needed for the task."
+},
+"s8_q11": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q7",
+"printed_label": "1.d. Prior to retrieving MDM from storage, persons who will handle these materials should inspect and don a disposable, fluid-resistant body covering with gathered cuffs, a pair of under gloves and a pair of over gloves. Safety glasses must be worn if MDM or MDM-contaminated wastes will be handled outside a BSC."
+},
+"s8_q12": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q8",
+"printed_label": "2. Aerosol generating activities need to be carried out in a biosafety cabinet unless otherwise approved by the IBC. a. Viable materials that require centrifugation must be loaded and unloaded into safety cups or sealed rotors inside the BSC. b. Homogenization devices should be placed inside the BSC for operation unless they have an aerosol containment system."
+},
+"s8_q13": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q9",
+"printed_label": "3. Primary containers of MDM should be closed and secondarily contained for movement from one workstation to another within the lab space to avoid the possibility for a spill."
+},
+"s8_q14": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q10",
+"printed_label": "4. Sharps should be eliminated if possible. When necessary, sharps designed to minimize handling steps will be selected, and persons performing tasks with sharps will complete a biohazard-free qualification exercise with the device prior to use with MDM."
+},
+"s8_q15": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q11",
+"printed_label": "5. Glass devices should be eliminated if possible. Plastic or Teflon-coated alternatives are less likely to present a cut/puncture hazard and should be used whenever possible."
+},
+"s8_q16": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q12",
+"printed_label": "6. Solid, non-sharps waste generated during MDM processing (including tissue residues) will be collected in a manner that will not allow free liquids to be present, nor bags to be punctured by devices with hard edges. To accomplish this, lab should plan to absorb or pour off liquids and use a cardboard or hard plastic liner in their biohazard bags to eliminate the bag puncture risk."
+},
+"s8_q17": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q13",
+"printed_label": "7. Whole tissues, organs or anatomical parts must be collected separately, double-bagged and stored in a leakproof secondary container in cold storage while awaiting disposal. Disposal of these wastes will be done only through VU Biosafety."
+},
+"s8_q18": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q14",
+"printed_label": "8. All procedure consumables including PPE and wipes used in disinfection should be collected and discarded as biohazardous waste unless stated otherwise in the lab-specific practices."
+},
+"s8_q19": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q15",
+"printed_label": "9. At the conclusion of procedures, all surfaces and items that came in contact with MDM should be cleaned and disinfected following the manufacturer’s instructions."
+},
+"s8_q20": {
+"kind": "scalar",
+"section": "S8",
+"printed_number": "Q16",
+"printed_label": "10. Once MDM work is complete and the area thoroughly disinfected, the biohazard bag of consumables should be closed and placed in the lab’s shipping container. Herpes B risk signage and equipment postings should then be removed so that all are aware that this specific hazard has been removed."
+}
+}
+}
+}
